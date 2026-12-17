@@ -1,0 +1,12 @@
+name = "ultah-dimas"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# KV untuk ucapan dan sesi admin. Isi id dari `wrangler kv namespace create GREETINGS`.
+[[kv_namespaces]]
+binding = "GREETINGS"
+id = "GANTI_DENGAN_ID_KV"
+
+# Frontend yang boleh membuka dashboard admin (tanpa / di akhir). Isi dengan domain frontend lo.
+[vars]
+ALLOWED_ORIGIN = "https://ultah.des.vercel.app"
